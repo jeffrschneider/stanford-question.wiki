@@ -40,7 +40,7 @@ A: the Crusades
 
 **Case 6B: An Era, Period or Event**  
 Q: When did the Germanic tribes claim territory in north and west Europe?  
-S:From their original homelands in Scandinavia and northern Europe, Germanic tribes expanded throughout northern and western Europe in the middle period of classical antiquity; southern Europe in late antiquity, conquering Celtic and other peoples; and by 800 CE, forming the Holy Roman Empire, the first German Empire.  
+S: From their original homelands in Scandinavia and northern Europe, Germanic tribes expanded throughout northern and western Europe in the middle period of classical antiquity; southern Europe in late antiquity, conquering Celtic and other peoples; and by 800 CE, forming the Holy Roman Empire, the first German Empire.  
 A: middle period of classical antiquity  
 
 **Case 6C: An Era, Period or Event**  
@@ -48,7 +48,7 @@ Q: When was the the second German empire founded?
 S: After Prussia unified the other states into the second German Empire after the Franco-German War, its long-time Chancellor, Otto von Bismarck (1862â€“90), long opposed colonial acquisitions, arguing that the burden of obtaining, maintaining, and defending such possessions would outweigh any potential benefits.  
 A: after the Franco-German War  
 
-**Case 7: When is Answered by a When (a condition becomes true) **  
+**Case 7: When is Answered by a when a condition becomes true**  
 Q: When did French Republicans back building the French empire?  
 S: Republicans, at first hostile to empire, only became supportive when Germany started to build her own colonial empire.  
 A: when Germany started to build her own  
