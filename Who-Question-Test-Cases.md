@@ -26,37 +26,47 @@ A: late 1870s
 **Case 4C: Approximate Dates**  
 Q: When were Joseph Schumpeter and Norman Angell at their most prolific writing period?  
 S: While these non-Marxist writers were at their most prolific before World War I, they remained active in the interwar years.  
-A:before World War I  
+A: before World War I  
+
+**Case 4D: Approximate Dates**  
+Q: When did British begin to build fort under William Trent?  
+S: Even before Washington returned, Dinwiddie had sent a company of 40 men under William Trent to that point, where in the early months of 1754 they began construction of a small stockaded fort.  
+A: early months of 1754  
 
 **Case 5: Descriptive Dates**  
 Q: When did Great Britain colonize Australia?  
 S: The country of Australia serves as a case study in relation to British settlement and colonial rule of the continent in the eighteenth century, as it was premised on terra nullius, and its settlers considered it unused by its sparse Aboriginal inhabitants.  
 A: the eighteenth century  
 
-**Case 6A: An Era, Period or Event**  
+**Case 6A: An Era, Period or Event**  (an event)  
 Q: When is the earliest most Marxists claim imperialism as an extension of capitalism has its roots
 S: Such writers have expanded the time period associated with the term so that it now designates neither a policy, nor a short space of decades in the late 19th century, but a world system extending over a period of centuries, often going back to Christopher Columbus and, in some accounts, to the Crusades.  
 A: the Crusades  
 
-**Case 6B: An Era, Period or Event**  
+**Case 6B: An Era, Period or Event**  (note a keyword, Period)  
 Q: When did the Germanic tribes claim territory in north and west Europe?  
 S: From their original homelands in Scandinavia and northern Europe, Germanic tribes expanded throughout northern and western Europe in the middle period of classical antiquity; southern Europe in late antiquity, conquering Celtic and other peoples; and by 800 CE, forming the Holy Roman Empire, the first German Empire.  
 A: middle period of classical antiquity  
 
-**Case 6C: An Era, Period or Event**  
+**Case 6C: An Era, Period or Event**  (note the preposition)  
 Q: When was the the second German empire founded?  
 S: After Prussia unified the other states into the second German Empire after the Franco-German War, its long-time Chancellor, Otto von Bismarck (1862â€“90), long opposed colonial acquisitions, arguing that the burden of obtaining, maintaining, and defending such possessions would outweigh any potential benefits.  
 A: after the Franco-German War  
+
+**Case 6D: An Era, Period or Event**  (note the gerund)  
+Q: When did the North American French and Indian War end?  
+S: The war in North America officially ended with the signing of the Treaty of Paris on 10 February 1763, and war in the European theatre of the Seven Years' War was settled by the Treaty of Hubertusburg on 15 February 1763.  
+A: signing of the Treaty of Paris on 10 February 1763
 
 **Case 7: When is Answered by a when a condition becomes true**  
 Q: When did French Republicans back building the French empire?  
 S: Republicans, at first hostile to empire, only became supportive when Germany started to build her own colonial empire.  
 A: when Germany started to build her own  
 
-Case 8: 
-
-
-
+**Case 8: Multiple Dates with a Coordinating Conjunction**
+Q: When did the UMC's General Board of Church and Society call on all United Methodists to abstain from alcohol for Lent?  
+S: Moreover, in 2011 and 2012, The United Methodist Church's General Board of Church and Society called on all United Methodists to abstain from alcohol for Lent.  
+A: 2011 and 2012  
 
 
 
