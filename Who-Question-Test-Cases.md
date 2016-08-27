@@ -13,17 +13,17 @@ Q: When did the Syrian Civil War begin?
 S: Originating as the Jama'at al-Tawhid wal-Jihad in 1999, it pledged allegiance to al-Qaeda in 2004, participated in the Iraqi insurgency that followed the March 2003 invasion of Iraq by Western forces, joined the fight in the Syrian Civil War beginning in March 2011, and was expelled from al-Qaeda in early 2014, (which complained of its failure to consult and "notorious intransigence")  
 A: March 2011  
 
-**Case 4A: Approximate Dates**  
+**Case 4A: Approximate Dates**  (note the preposition preceding the date)  
 Q: When did the age of Imperialism begin?  
 S: The Age of Imperialism, a time period beginning around 1700, saw (generally European) industrializing nations engaging in the process of colonizing, influencing, and annexing other parts of the world in order to gain political power.  
 A: around 1700  
 
-**Case 4B: Approximate Dates**  
+**Case 4B: Approximate Dates**  (adjective before date: PoS= JJ CD, where CD is an NER Date) 
 Q: When did the term imperialism first come to be used by its current definition?  
 S: The term "Imperialism" was originally introduced into English in its present sense in the late 1870s by opponents of the allegedly aggressive and ostentatious imperial policies of British prime Minister Benjamin Disraeli.  
 A: late 1870s  
 
-**Case 4C: Approximate Dates**  
+**Case 4C: Approximate Dates**  (Preposition precedes event) 
 Q: When were Joseph Schumpeter and Norman Angell at their most prolific writing period?  
 S: While these non-Marxist writers were at their most prolific before World War I, they remained active in the interwar years.  
 A: before World War I  
@@ -68,10 +68,17 @@ Q: When did the UMC's General Board of Church and Society call on all United Met
 S: Moreover, in 2011 and 2012, The United Methodist Church's General Board of Church and Society called on all United Methodists to abstain from alcohol for Lent.  
 A: 2011 and 2012  
 
+**Case 9: False "When" Question**  
+Q: When forces are from the presence of differnet objects, what law gives symmetry?  
+> This should be tagged as a "What" question 
 
+** Case 10: NER Fails to Detect Date on Cardinal**  
+Q: When was the Duchy of Normandy founded?  
+S: The Duchy of Normandy, which began in 911 as a fiefdom, was established by the treaty of Saint-Clair-sur-Epte between King Charles III of West Francia and the famed Viking ruler Rollo, and was situated in the former Frankish kingdom of Neustria.  
+A: 911  
+> NER doesn't detect it as a Date; but it does see it's a PoS "CD" and preceded by common cues   
 
-
-
-
-
-
+**Case 10 (same scenario; another test case)**  
+Q: When did the attack occur in which the Normans impressed Prince Guaimar III occur?  
+S: In 999, according to Amatus of Montecassino, Norman pilgrims returning from Jerusalem called in at the port of Salerno when a Saracen attack occurred.  
+A: 999  
