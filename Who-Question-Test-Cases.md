@@ -58,7 +58,7 @@ Q: When did the North American French and Indian War end?
 S: The war in North America officially ended with the signing of the Treaty of Paris on 10 February 1763, and war in the European theatre of the Seven Years' War was settled by the Treaty of Hubertusburg on 15 February 1763.  
 A: signing of the Treaty of Paris on 10 February 1763
 
-**Case 7: When is Answered by a when a condition becomes true**  
+**Case 7: When is Answered when a condition becomes true**  
 Q: When did French Republicans back building the French empire?  
 S: Republicans, at first hostile to empire, only became supportive when Germany started to build her own colonial empire.  
 A: when Germany started to build her own  
